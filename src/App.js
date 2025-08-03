@@ -7,7 +7,7 @@ function App() {
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
-          Edit <code>src/App.js</code> and save to reload.
+          HEELLO GUYS ITS ME WAJIHA AND THIS IS MY FIRST REACT APP
         </p>
         <a
           className="App-link"
